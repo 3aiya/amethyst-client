@@ -59,13 +59,13 @@ Pick the file for **your** Minecraft version. All versions are also on the
 
 | Minecraft | Java | Fabric Loader | Download |
 |---|---|---|---|
-| **26.4.1** | 25+ | 0.20.0+ | [⬇ amethystclient-1.0.1+mc26.4.1.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.1-mc26.4.1/amethystclient-1.0.1+mc26.4.1.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.1-mc26.4.1) |
-| **26.4** | 25+ | 0.20.0+ | [⬇ amethystclient-1.0.1+mc26.4.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.1-mc26.4/amethystclient-1.0.1+mc26.4.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.1-mc26.4) |
-| **26.3** | 25+ | 0.19.3+ | [⬇ amethystclient-1.0.1+mc26.3.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.1-mc26.3/amethystclient-1.0.1+mc26.3.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.1-mc26.3) |
-| **26.2** | 25+ | 0.18.4+ | [⬇ amethystclient-1.0.1+mc26.2.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.1-mc26.2/amethystclient-1.0.1+mc26.2.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.1-mc26.2) |
-| **26.1.2** | 25+ | 0.18.4+ | [⬇ amethystclient-1.0.1+mc26.1.2.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.1-mc26.1.2/amethystclient-1.0.1+mc26.1.2.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.1-mc26.1.2) |
-| **1.21.11** | 21+ | 0.16.0+ | [⬇ amethystclient-1.0.1+mc1.21.11.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.1-mc1.21.11/amethystclient-1.0.1+mc1.21.11.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.1-mc1.21.11) |
-| **1.21.1** | 21+ | 0.16.0+ | [⬇ amethystclient-1.0.1+mc1.21.1.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.1-mc1.21.1/amethystclient-1.0.1+mc1.21.1.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.1-mc1.21.1) |
+| **26.4.1** | 25+ | 0.20.0+ | [⬇ amethystclient-1.0.2+mc26.4.1.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.2-mc26.4.1/amethystclient-1.0.2+mc26.4.1.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.2-mc26.4.1) |
+| **26.4** | 25+ | 0.20.0+ | [⬇ amethystclient-1.0.2+mc26.4.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.2-mc26.4/amethystclient-1.0.2+mc26.4.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.2-mc26.4) |
+| **26.3** | 25+ | 0.19.3+ | [⬇ amethystclient-1.0.2+mc26.3.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.2-mc26.3/amethystclient-1.0.2+mc26.3.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.2-mc26.3) |
+| **26.2** | 25+ | 0.18.4+ | [⬇ amethystclient-1.0.2+mc26.2.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.2-mc26.2/amethystclient-1.0.2+mc26.2.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.2-mc26.2) |
+| **26.1.2** | 25+ | 0.18.4+ | [⬇ amethystclient-1.0.2+mc26.1.2.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.2-mc26.1.2/amethystclient-1.0.2+mc26.1.2.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.2-mc26.1.2) |
+| **1.21.11** | 21+ | 0.16.0+ | [⬇ amethystclient-1.0.2+mc1.21.11.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.2-mc1.21.11/amethystclient-1.0.2+mc1.21.11.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.2-mc1.21.11) |
+| **1.21.1** | 21+ | 0.16.0+ | [⬇ amethystclient-1.0.2+mc1.21.1.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.2-mc1.21.1/amethystclient-1.0.2+mc1.21.1.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.2-mc1.21.1) |
 
 Release files are named `amethystclient-<version>+mc<minecraft>.jar`.
 
