@@ -14,6 +14,7 @@ import com.amethystclient.hud.modules.HideJoinLeaveModule;
 import com.amethystclient.hud.modules.HideScoreboardModule;
 import com.amethystclient.hud.modules.HideTitlesModule;
 import com.amethystclient.hud.modules.KeystrokesModule;
+import com.amethystclient.hud.modules.MacroModule;
 import com.amethystclient.hud.modules.MemoryModule;
 import com.amethystclient.hud.modules.ModuleListModule;
 import com.amethystclient.hud.modules.PingModule;
@@ -66,6 +67,7 @@ public final class Modules {
 			// Player
 			new ArmorModule(),
 			new KeystrokesModule(),
+			new MacroModule(),
 			// Misc
 			new ClockModule(),
 			new SessionTimeModule());

@@ -22,7 +22,8 @@ public abstract class ServerListMixin {
 	@Final
 	private List<ServerInfo> hiddenServers;
 
-	@Inject(method = "loadFile", at = @At("TAIL"))
+	// RETURN, not TAIL: without a servers.dat (a fresh install) the game returns early.
+	@Inject(method = "loadFile", at = @At("RETURN"))
 	private void amethystclient$pinAmethystServer(CallbackInfo ci) {
 		AmethystServers.pinToTop(servers, hiddenServers);
 	}

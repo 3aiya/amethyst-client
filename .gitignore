@@ -11,3 +11,6 @@ bin/
 .idea/
 .vscode/
 *.iml
+
+# Local backups (GitHub rejects files over 100 MB)
+*.zip

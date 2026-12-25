@@ -1,0 +1,22 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.amethystclient.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"BossHealthOverlayMixin",
+		"ChatComponentMixin",
+		"ClientCommonPacketListenerImplAccessor",
+		"ClientCommonPacketListenerImplMixin",
+		"HudMixin",
+		"JoinMultiplayerScreenMixin",
+		"MinecraftAccessor",
+		"MinecraftMixin",
+		"OnlineServerEntryMixin",
+		"PackRepositoryMixin",
+		"ServerListMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

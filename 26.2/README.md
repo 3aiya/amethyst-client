@@ -56,3 +56,11 @@ downloaded normally on the next join. Deleting the whole folder is safe.
 ./gradlew build          # → build/libs/amethystclient-1.0.0.jar
 ./gradlew runClient      # dev client
 ```
+
+## Macros
+
+The **Macros** module (Player column of the menu, Right Shift) turns the macro system on or off and sets
+the delay between lines. The **Macro Editor** row under it opens the editor: each macro has a name,
+the text to send and a key. Text starting with `/` is sent as a command, anything else as chat, and
+`;;` chains several lines (`/home ;; hello`). Keys do nothing while a screen (chat, menu) is open.
+Macros are saved in `config/amethystclient/macros.json`.

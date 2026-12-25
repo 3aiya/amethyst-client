@@ -7,7 +7,7 @@
 Amethyst Client remembers each server's resource pack and only downloads it again when the server
 actually changes it. Joining becomes instant: no prompt, no download bar, no reload screen.
 
-[![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1%20%7C%201.21.11%20%7C%2026.1.2%20%7C%2026.2-62b47a?style=flat-square)](#-download)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1%20%7C%201.21.11%20%7C%2026.1.2%20%7C%2026.2%20%7C%2026.3%20%7C%2026.4%20%7C%2026.4.1-62b47a?style=flat-square)](#-download)
 [![Fabric](https://img.shields.io/badge/Mod%20loader-Fabric-dbb69b?style=flat-square)](https://fabricmc.net/)
 [![Client side](https://img.shields.io/badge/Side-Client%20only-9b6bd6?style=flat-square)](#-for-server-owners)
 [![Downloads](https://img.shields.io/github/downloads/3aiya/amethyst-client/total?style=flat-square&color=9b6bd6)](https://github.com/3aiya/amethyst-client/releases)
@@ -59,6 +59,9 @@ Pick the file for **your** Minecraft version. All versions are also on the
 
 | Minecraft | Java | Fabric Loader | Download |
 |---|---|---|---|
+| **26.4.1** | 25+ | 0.20.0+ | [⬇ amethystclient-1.0.1+mc26.4.1.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.1-mc26.4.1/amethystclient-1.0.1+mc26.4.1.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.1-mc26.4.1) |
+| **26.4** | 25+ | 0.20.0+ | [⬇ amethystclient-1.0.1+mc26.4.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.1-mc26.4/amethystclient-1.0.1+mc26.4.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.1-mc26.4) |
+| **26.3** | 25+ | 0.19.3+ | [⬇ amethystclient-1.0.1+mc26.3.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.1-mc26.3/amethystclient-1.0.1+mc26.3.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.1-mc26.3) |
 | **26.2** | 25+ | 0.18.4+ | [⬇ amethystclient-1.0.1+mc26.2.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.1-mc26.2/amethystclient-1.0.1+mc26.2.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.1-mc26.2) |
 | **26.1.2** | 25+ | 0.18.4+ | [⬇ amethystclient-1.0.1+mc26.1.2.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.1-mc26.1.2/amethystclient-1.0.1+mc26.1.2.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.1-mc26.1.2) |
 | **1.21.11** | 21+ | 0.16.0+ | [⬇ amethystclient-1.0.1+mc1.21.11.jar](https://github.com/3aiya/amethyst-client/releases/download/v1.0.1-mc1.21.11/amethystclient-1.0.1+mc1.21.11.jar) · [release notes](https://github.com/3aiya/amethyst-client/releases/tag/v1.0.1-mc1.21.11) |
@@ -155,9 +158,12 @@ Each Minecraft version is its own Gradle project:
 | [`1.21.11/`](1.21.11/) | 1.21.11 | 21 | 0.141.6+1.21.11 | Yarn |
 | [`26.1.2/`](26.1.2/) | 26.1.2 | 25 | 0.155.3+26.1.2 | Mojang (unobfuscated) |
 | [`26.2/`](26.2/) | 26.2 | 25 | 0.161.0+26.2 | Mojang (unobfuscated) |
+| [`26.3/`](26.3/) | 26.3 | 25 | 0.170.0+26.3 | Mojang (unobfuscated) |
+| [`26.4/`](26.4/) | 26.4 | 25 | 0.169.4+26.4 | Mojang (unobfuscated) |
+| [`26.4.1/`](26.4.1/) | 26.4.1 | 25 | 0.170.1+26.4.1 | Mojang (unobfuscated) |
 
 ```sh
-cd 26.2
+cd 26.4.1
 ./gradlew build        # → build/libs/amethystclient-<version>.jar
 ./gradlew runClient    # start a development client
 ```

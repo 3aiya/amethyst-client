@@ -109,6 +109,19 @@ public final class Game {
 		return GLFW.glfwGetKey(mc().getWindow().handle(), key) == GLFW.GLFW_PRESS;
 	}
 
+	/** Sends {@code text} as a chat message, or as a command if it starts with "/". */
+	public static void send(String text) {
+		LocalPlayer player = mc().player;
+		if (player == null || text.isBlank()) {
+			return;
+		}
+		if (text.startsWith("/")) {
+			player.connection.sendCommand(text.substring(1));
+		} else {
+			player.connection.sendChat(text);
+		}
+	}
+
 	/** Worn armour, helmet first, then (if {@code held}) the main-hand item; empty slots are left out. */
 	public static List<Item> equipment(boolean held) {
 		List<Item> items = new ArrayList<>();

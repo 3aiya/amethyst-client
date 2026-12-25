@@ -5,6 +5,7 @@ import com.amethystclient.hud.setting.ListSetting;
 import com.amethystclient.hud.setting.ModeSetting;
 import com.amethystclient.hud.setting.Setting;
 import com.amethystclient.hud.setting.SliderSetting;
+import com.amethystclient.macro.MacroScreen;
 import com.amethystclient.ui.AmethystTheme;
 import com.amethystclient.ui.Draw;
 import com.amethystclient.ui.Glyphs;
@@ -206,6 +207,8 @@ public class HudSettingsPage extends Page {
 									v -> config.backgroundOpacity = v, v -> Math.round(v * 100) + "%"),
 							new SliderSetting("Scale", 0.5, 2, 0.05, () -> config.scale,
 									v -> config.scale = v, v -> Math.round(v * 100) + "%"))));
+			case PLAYER -> List.of(new Entry("Macro Editor", "Make macros: a key that sends a chat message or command", null,
+					() -> false, MacroScreen::open, List.of()));
 			case MISC -> List.of(
 					new Entry("Edit Layout", "Drag the HUD modules around the screen", null,
 							() -> false, () -> setLayoutMode(true), List.of()),
@@ -804,7 +807,7 @@ public class HudSettingsPage extends Page {
 	}
 
 	/** Short display name of a GLFW key. */
-	static String keyName(int key) {
+	public static String keyName(int key) {
 		String name = key == GLFW.GLFW_KEY_SPACE ? null : GLFW.glfwGetKeyName(key, 0);
 		if (name != null && !name.isBlank()) {
 			return name.toUpperCase(Locale.ROOT);
